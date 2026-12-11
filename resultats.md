@@ -9,9 +9,9 @@
 | Version | Nombre de processus | Temps |
 |---|---:|---|
 | Séquentielle | 1 | 582,165 s |
-| MPI | 2 | À mesurer |
-| MPI | 4 | À mesurer |
-| MPI | 8 | À mesurer |
+| MPI | 2 | 585,333 |
+| MPI | 4 | 273,532 |
+| MPI | 8 | 251,155 |
 
 ## Conclusion
 
